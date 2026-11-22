@@ -9,4 +9,5 @@
 
 - Paper: [`paper/main.pdf`](paper/main.pdf) (source: `paper/main.tex`, `paper/refs.bib`; build: `make -C paper`).
 - Search code: [`code/`](code/) (`orth.cpp`, `fast4.cpp`; build and run instructions in `code/README.md`).
-- Licence: paper and documents CC BY 4.0 (`LICENSE`), source code MIT (`code/LICENSE`); attribution required. Citation: `CITATION.cff`.
+- Lean: [`lean/`](lean/) (formalisation of the argument without the computation; work in progress).
+- Licence: paper and documents CC BY 4.0 (`LICENSE`), source code MIT (`code/LICENSE`, `lean/LICENSE`); attribution required. Citation: `CITATION.cff`.
