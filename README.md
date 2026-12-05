@@ -11,3 +11,11 @@
 - Search code: [`code/`](code/) (`orth.cpp`, `fast4.cpp`; build and run instructions in `code/README.md`).
 - Lean: [`lean/`](lean/) (formalisation of the argument without the computation; work in progress).
 - Licence: paper and documents CC BY 4.0 (`LICENSE`), source code MIT (`code/LICENSE`, `lean/LICENSE`); attribution required. Citation: `CITATION.cff`.
+
+## Related papers on the projective plane of order 18
+
+Each repository holds one paper.
+
+- [finite-projective-plane-order-18](https://github.com/yudaikobayashi/finite-projective-plane-order-18): no collineation of order 17 (computer-assisted).
+- [plane-order-18-collineation-groups](https://github.com/yudaikobayashi/plane-order-18-collineation-groups): the structure of the full collineation group.
+- [plane18-small-words](https://github.com/yudaikobayashi/plane18-small-words): small words in the binary code of the plane, and the computer searches used by the collineation paper.
